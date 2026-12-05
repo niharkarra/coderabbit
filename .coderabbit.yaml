@@ -1,0 +1,11 @@
+# Central CodeRabbit configuration for every niharkarra repository that has no
+# .coderabbit.yaml of its own. Owner request: no automatic reviews, summaries,
+# status comments or replies, so no notification emails on commits, pushes or merges.
+reviews:
+  auto_review:
+    enabled: false
+  high_level_summary: false
+  poem: false
+  review_status: false
+chat:
+  auto_reply: false
